@@ -9,8 +9,7 @@
 
     powerManagement.enable = true;
     powerManagement.finegrained = false;
-    moduleParams.nvidia.NVreg_DynamicPowerManagement = "0x00";
-    dynamicBoost.enable = false;
+    dynamicBoost.enable = true;
 
     open = false;
     nvidiaSettings = true;
