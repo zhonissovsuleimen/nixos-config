@@ -22,6 +22,7 @@
         git
         telegram-desktop
         gamemode
+        weka
       ];
     })
   ];
