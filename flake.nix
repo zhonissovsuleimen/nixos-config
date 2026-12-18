@@ -5,6 +5,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     home-manager.url = "github:nix-community/home-manager/master";
     plasma-manager.url = "github:nix-community/plasma-manager/trunk";
+    pods.url = "github:superultrainc/pods/v1.0.7";
     # maccel.url = "github:Gnarus-G/maccel";
     # temporary replacement maccel
     maccel.url = "github:chrisheib/maccel/fix/nixos-kernel-module-install";
