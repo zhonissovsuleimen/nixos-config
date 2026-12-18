@@ -4,7 +4,7 @@
     lshw
     evtest
     ncdu
-    nvtopPackages.nvidia
+    nvtop
     tree
     s-tui
   ];

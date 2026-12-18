@@ -1,9 +1,9 @@
-{ inputs, ... }:
+{ config, inputs, ... }:
 
 {
   imports = [ inputs.pods.homeManagerModules.default ];
 
-  home.stateVersion = "25.11";
+  home.stateVersion = config.home.version.release;
   services.pods.enable = true;
 }
 

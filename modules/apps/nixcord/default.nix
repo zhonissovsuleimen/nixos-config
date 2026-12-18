@@ -3,8 +3,10 @@
     enable = true;
     user = "sulya";
 
-    discord.vencord.enable = false;
-    discord.equicord.enable = true;
+    discord.electron = {
+      enable = true;
+      clientMod = "equicord";
+    };
 
     config = {
       autoUpdate = true;
